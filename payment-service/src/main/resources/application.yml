@@ -1,0 +1,35 @@
+
+server:
+  port: 8084
+
+spring:
+  application:
+    name: PAYMENT-SERVICE
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/venture_payment
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+jwt:
+  secret: MyVentureSeedSecretKeyForJWT2026Secure
+
+internal:
+  service-token: MyVentureSeedSecretKeyForJWT2026Secure

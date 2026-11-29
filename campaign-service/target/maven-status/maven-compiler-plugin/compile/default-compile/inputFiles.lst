@@ -1,0 +1,15 @@
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/Campaign.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignController.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignEvents.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignEvidence.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignEvidenceRepository.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignReport.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignReportRepository.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignRepository.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignServiceApplication.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignUpdate.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignUpdateRepository.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignVerificationHistory.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/CampaignVerificationHistoryRepository.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/JwtServiceFilter.java
+/workspace/campaign-service/src/main/java/com/ventureseed/campaign/WebSocketConfig.java

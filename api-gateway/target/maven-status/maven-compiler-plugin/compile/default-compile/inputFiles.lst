@@ -1,0 +1,3 @@
+/workspace/api-gateway/src/main/java/com/ventureseed/gateway/ApiGatewayApplication.java
+/workspace/api-gateway/src/main/java/com/ventureseed/gateway/GatewayConfig.java
+/workspace/api-gateway/src/main/java/com/ventureseed/gateway/JwtGatewayFilter.java
