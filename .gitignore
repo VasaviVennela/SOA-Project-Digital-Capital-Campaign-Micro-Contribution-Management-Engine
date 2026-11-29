@@ -1,0 +1,19 @@
+
+# Java compiled files
+target/
+**/target/
+
+# Node dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
